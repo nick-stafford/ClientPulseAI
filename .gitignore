@@ -1,19 +1,24 @@
-# Environment variables
-.env
-
 # Python
 __pycache__/
 *.py[cod]
-venv/
-.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
 
-# Database
-*.db
+# Environment
+.env
+.venv/
+venv/
 
 # IDE
-.idea/
 .vscode/
+.idea/
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Project
+*.db
+data/cache/
